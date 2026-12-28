@@ -1,1 +1,2 @@
-console.log("Olá mundo! Estou estudando JavaScript.");
+let nome = "Fabiana";
+console.log(nome);
